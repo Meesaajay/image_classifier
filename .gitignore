@@ -1,0 +1,19 @@
+# Ignore dataset
+dataset/
+
+# Ignore test image
+test.jpg
+
+# Ignore virtual environments
+imgclsenv/
+venv/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore model files (if you save trained models)
+*.h5
+*.pb
+*.ckpt
